@@ -19,8 +19,8 @@ def contacto(request):
    if request.method=="POST":
         #subject=request.POST["asunto"]
         textUser=  "\nNOMBRE y APELLIDO: " + request.POST["nombre"] + " " + request.POST["apellido"] + "\nCORREO ELECTRONICO: " + request.POST["email"] +  "\nNº TELEFONO: " + request.POST["telefono"] + "\nMENSAJE: " + request.POST["mensaje"]
-        email_form=settings.EMAIL_HOST_USER
-        recipient_list=["ezequiel_30_12@hotmail.com"]
+        email_form=settings.EMAIL_HOST_USER or None
+        recipient_list=[settings.CONTACT_EMAIL]
         send_mail(request.POST["asunto"], textUser, email_form, recipient_list)
         
         textUser="Su mensaje se ha enviado correctamente, le respondemos a la brevedad!"
