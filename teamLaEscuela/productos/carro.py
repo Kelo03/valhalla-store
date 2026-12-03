@@ -9,7 +9,7 @@ class Carro:
 
     def agregar(self,juego):
         if(str(juego.id)not in self.carro.keys()):
-            self.carro[juego.id]={
+            self.carro[str(juego.id)]={
                 "juego_id":juego.id,
                 "nombre":juego.nombre,
                 "categoria":juego.categoria,
@@ -19,10 +19,8 @@ class Carro:
             }
             self.guardar_carro() 
         else:
-            for key ,valor in self.carro.items():
-                if key==str(juego.id):
-                    print("el producto ya se encuentra en el carrito")
-                    break
+            # Si el juego ya está en el carrito, se suma una unidad
+            self.carro[str(juego.id)]["cantidad"] += 1
             self.guardar_carro() 
         
     

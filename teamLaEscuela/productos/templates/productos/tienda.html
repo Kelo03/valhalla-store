@@ -24,6 +24,7 @@
                         </span>
                         <span class="item-price">
                           PRECIO : {{value.precio}} $
+                          · CANTIDAD : {{value.cantidad}}
                         </span>
                     </div>
                     <div>
@@ -54,14 +55,14 @@
                       {% if request.session.carro.items %}
                           {% for key,value in request.session.carro.items %}
                           <tr>
-                              <td > <h5 style="color: white">{{value.nombre}}</h3></td>
+                              <td > <h5 style="color: white">{{value.nombre}} x{{value.cantidad}}</h5></td>
                               <td> <h5 style="color: white">{{value.precio}} $</h5></td>
                           </tr>
                           {% endfor %}
                       {% endif %}
                       <tr>
                           <td style="color: white">TOTAL:</td>
-                          <td><h5 style="color: white"> {{importe_total_carro}}$</h5></td>
+                          <td><h5 style="color: white"> {{importe_total_carro|floatformat:2}}$</h5></td>
                       </tr>
                       <tr>
                           <td>
