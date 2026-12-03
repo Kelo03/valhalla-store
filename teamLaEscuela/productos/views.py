@@ -19,6 +19,16 @@ from django.views.generic.detail import DetailView
 from django.core.paginator import Paginator
 
 from django.contrib.auth.decorators import login_required
+from django.contrib.auth.mixins import LoginRequiredMixin, UserPassesTestMixin
+
+
+class SoloAdministradoresMixin(LoginRequiredMixin, UserPassesTestMixin):
+    """Solo los usuarios administradores (is_staff) pueden crear, editar o borrar juegos."""
+    login_url = '/'
+
+    def test_func(self):
+        return self.request.user.is_staff
+
 
 
 
@@ -35,14 +45,12 @@ class listaJuegos(ListView): #poner como views por que usa listas
         categoria = self.request.GET.get('categoria')
         if categoria:
             object_list = self.model.objects.filter(Q(categoria__icontains=categoria))
-            print("object_list: ",object_list)   
         elif query:
             object_list = self.model.objects.filter(Q(nombre__icontains=query)|
             Q(desarrolladora__icontains=query))
       
         else:
             object_list = self.model.objects.all()
-            print("object_list else: ",object_list)
         return object_list
 
 
@@ -60,18 +68,16 @@ class juegosListView(ListView):
         categoria = self.request.GET.get('categoria')
         if categoria:
             object_list = self.model.objects.filter(Q(categoria__icontains=categoria))
-            print("object_list: ",object_list)   
         elif query:
             object_list = self.model.objects.filter(Q(nombre__icontains=query)|
             Q(desarrolladora__icontains=query))
       
         else:
             object_list = self.model.objects.all()
-            print("object_list else: ",object_list)
         return object_list
     
 
-class juegosCreate(CreateView):
+class juegosCreate(SoloAdministradoresMixin, CreateView):
     model=Juegos
     #fields = ['nombre', 'descripcion','categoria','desarrolladora','fecha_de_lanzamiento','precio', 'imagen']
     form_class= juegosForm
@@ -81,7 +87,7 @@ class juegosCreate(CreateView):
 #################################################################################
 
 
-class juegosUpdate(UpdateView):
+class juegosUpdate(SoloAdministradoresMixin, UpdateView):
     model=Juegos
     #fields = ['nombre', 'descripcion','categoria','desarrolladora','fecha_de_lanzamiento','precio', 'imagen']
     form_class = juegosForm
@@ -91,7 +97,7 @@ class juegosUpdate(UpdateView):
         return reverse_lazy('juegos')+'?Actualizado'
 
 
-class juegosDelete(DeleteView):
+class juegosDelete(SoloAdministradoresMixin, DeleteView):
     model = Juegos
     #template_name= 'productos/juegos_confirm_delete.html'
     success_url = reverse_lazy('juegos')      
@@ -110,7 +116,7 @@ class juegosDetailView(DetailView):
 @login_required(login_url='/')
 def tienda(request):
     juegos=Juegos.objects.all()
-    return render(request,"productos/tienda.html",{juegos:'juegos'})
+    return render(request,"productos/tienda.html",{'juegos': juegos})
 
 # Create your views here.
 @login_required(login_url='/')

@@ -11,6 +11,7 @@
             <div class="buttons row">
                 <div class="col-2"></div>
                 <div class="holder">
+                    {% if user.is_staff %}
                     <a href="/create" class="btn btn-icon">
                         <span class="icon">
                             <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-plus-square" viewBox="0 0 16 16">
@@ -20,6 +21,7 @@
                         </span>
                         <span class="label">Crear</span>
                     </a>
+                    {% endif %}
                 </div>
             </div>
         </li>
@@ -69,8 +71,8 @@
                                 <td> <a class=" info material-symbols-outlined "  href="{% url 'detail' juego.id %}">info</a> </td>
                                 <td> <a class="carrito material-symbols-outlined" href="{% url 'agregar' juego.id %}" >garden_cart</a></td>
                                 {% if user.is_superuser %}                      
-                                <td> <a class=" delete material-symbols-outlined" href="{% url 'delete' juego.id %}">delete</a> </td>                
-                                <td><a class=" edit material-symbols-outlined" href="{% url 'update' juego.id %}" >rate_review</a></td>
+                                {% if user.is_staff %}<td> <a class=" delete material-symbols-outlined" href="{% url 'delete' juego.id %}">delete</a> </td>{% endif %}                
+                                {% if user.is_staff %}<td><a class=" edit material-symbols-outlined" href="{% url 'update' juego.id %}" >rate_review</a></td>{% endif %}
                                 {% endif %}
                             </tr>
                         {% endfor %}
