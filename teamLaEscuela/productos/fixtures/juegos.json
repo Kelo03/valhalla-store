@@ -1,0 +1,210 @@
+[
+  {
+    "model": "productos.juegos",
+    "pk": 1,
+    "fields": {
+      "nombre": "Age of Empires II",
+      "descripcion": "Construí una civilización medieval, juntá recursos y liderá ejércitos en batallas de estrategia en tiempo real.",
+      "categoria": "Estrategia",
+      "desarrolladora": "Ensemble Studios",
+      "fecha_de_lanzamiento": "1999",
+      "precio": 9.99,
+      "imagenSmall": "juegos/AgOfEmpires2_L.jpg",
+      "imagenBig": "juegos/AgeOfEmpires2_H.jpg",
+      "created": "2022-11-02T12:00:00Z",
+      "updated": "2022-11-02T12:00:00Z"
+    }
+  },
+  {
+    "model": "productos.juegos",
+    "pk": 2,
+    "fields": {
+      "nombre": "Assassin's Creed Odyssey",
+      "descripcion": "Recorré la antigua Grecia como mercenario en un mundo abierto lleno de misiones, batallas navales y mitología.",
+      "categoria": "Acción",
+      "desarrolladora": "Ubisoft Quebec",
+      "fecha_de_lanzamiento": "2018",
+      "precio": 29.99,
+      "imagenSmall": "juegos/AssasinsCreedOdyssey_L.jpg",
+      "imagenBig": "juegos/AssasinsCreedOdyssey_H.webp",
+      "created": "2022-11-03T12:00:00Z",
+      "updated": "2022-11-03T12:00:00Z"
+    }
+  },
+  {
+    "model": "productos.juegos",
+    "pk": 3,
+    "fields": {
+      "nombre": "BioShock Infinite",
+      "descripcion": "Un shooter en primera persona ambientado en Columbia, una ciudad que flota en el cielo.",
+      "categoria": "Shooter",
+      "desarrolladora": "Irrational Games",
+      "fecha_de_lanzamiento": "2013",
+      "precio": 19.99,
+      "imagenSmall": "juegos/BioShockInfinite_L.jpg",
+      "imagenBig": "juegos/BioShockInfinite_H.jpg",
+      "created": "2022-11-04T12:00:00Z",
+      "updated": "2022-11-04T12:00:00Z"
+    }
+  },
+  {
+    "model": "productos.juegos",
+    "pk": 4,
+    "fields": {
+      "nombre": "Cyberpunk 2077",
+      "descripcion": "Juego de rol en mundo abierto en Night City, una megaciudad futurista obsesionada con el poder y la tecnología.",
+      "categoria": "Rol",
+      "desarrolladora": "CD Projekt Red",
+      "fecha_de_lanzamiento": "2020",
+      "precio": 39.99,
+      "imagenSmall": "juegos/CyberPunk_L.jpg",
+      "imagenBig": "juegos/Cyberpunk_H.png",
+      "created": "2022-11-05T12:00:00Z",
+      "updated": "2022-11-05T12:00:00Z"
+    }
+  },
+  {
+    "model": "productos.juegos",
+    "pk": 5,
+    "fields": {
+      "nombre": "Far Cry 5",
+      "descripcion": "Enfrentá a una secta armada que tomó el control de un condado rural de Montana en este shooter de mundo abierto.",
+      "categoria": "Shooter",
+      "desarrolladora": "Ubisoft Montreal",
+      "fecha_de_lanzamiento": "2018",
+      "precio": 24.99,
+      "imagenSmall": "juegos/FarCry5_L.jpg",
+      "imagenBig": "juegos/FarCry5_H.webp",
+      "created": "2022-11-06T12:00:00Z",
+      "updated": "2022-11-06T12:00:00Z"
+    }
+  },
+  {
+    "model": "productos.juegos",
+    "pk": 6,
+    "fields": {
+      "nombre": "Grand Theft Auto V",
+      "descripcion": "Tres protagonistas, una ciudad enorme y una historia de robos en Los Santos, con modo historia y online.",
+      "categoria": "Acción",
+      "desarrolladora": "Rockstar North",
+      "fecha_de_lanzamiento": "2013",
+      "precio": 29.99,
+      "imagenSmall": "juegos/GTAV_L.jpg",
+      "imagenBig": "juegos/GTAV_H.jpg",
+      "created": "2022-11-07T12:00:00Z",
+      "updated": "2022-11-07T12:00:00Z"
+    }
+  },
+  {
+    "model": "productos.juegos",
+    "pk": 7,
+    "fields": {
+      "nombre": "Left 4 Dead 2",
+      "descripcion": "Shooter cooperativo para cuatro jugadores: sobreviví a hordas de infectados en distintas campañas.",
+      "categoria": "Shooter",
+      "desarrolladora": "Valve",
+      "fecha_de_lanzamiento": "2009",
+      "precio": 9.99,
+      "imagenSmall": "juegos/Left4Dead2_L.jpg",
+      "imagenBig": "juegos/Left4Dead2_H.jpg",
+      "created": "2022-11-08T12:00:00Z",
+      "updated": "2022-11-08T12:00:00Z"
+    }
+  },
+  {
+    "model": "productos.juegos",
+    "pk": 8,
+    "fields": {
+      "nombre": "No Man's Sky",
+      "descripcion": "Explorá un universo generado por procedimientos con millones de planetas para descubrir, construir y comerciar.",
+      "categoria": "Aventura",
+      "desarrolladora": "Hello Games",
+      "fecha_de_lanzamiento": "2016",
+      "precio": 29.99,
+      "imagenSmall": "juegos/NoManSky_L.jpg",
+      "imagenBig": "juegos/NoManSky_H.jpg",
+      "created": "2022-11-09T12:00:00Z",
+      "updated": "2022-11-09T12:00:00Z"
+    }
+  },
+  {
+    "model": "productos.juegos",
+    "pk": 9,
+    "fields": {
+      "nombre": "Red Dead Redemption 2",
+      "descripcion": "Una historia del Lejano Oeste: viví como forajido de la banda de Van der Linde en un mundo abierto enorme.",
+      "categoria": "Acción",
+      "desarrolladora": "Rockstar Games",
+      "fecha_de_lanzamiento": "2018",
+      "precio": 39.99,
+      "imagenSmall": "juegos/RedDeadRedemption_L.jpg",
+      "imagenBig": "juegos/RedDeadRedemption_H.jpg",
+      "created": "2022-11-10T12:00:00Z",
+      "updated": "2022-11-10T12:00:00Z"
+    }
+  },
+  {
+    "model": "productos.juegos",
+    "pk": 10,
+    "fields": {
+      "nombre": "Sekiro: Shadows Die Twice",
+      "descripcion": "Un shinobi en el Japón feudal: combates exigentes basados en la precisión y el contraataque.",
+      "categoria": "Acción",
+      "desarrolladora": "FromSoftware",
+      "fecha_de_lanzamiento": "2019",
+      "precio": 44.99,
+      "imagenSmall": "juegos/Sekiro_L.jpg",
+      "imagenBig": "juegos/Sekiro_H.jpg",
+      "created": "2022-11-11T12:00:00Z",
+      "updated": "2022-11-11T12:00:00Z"
+    }
+  },
+  {
+    "model": "productos.juegos",
+    "pk": 11,
+    "fields": {
+      "nombre": "Star Wars Jedi: Fallen Order",
+      "descripcion": "Un aprendiz jedi que escapó de la Orden 66 recorre planetas mientras huye del Imperio.",
+      "categoria": "Aventura",
+      "desarrolladora": "Respawn Entertainment",
+      "fecha_de_lanzamiento": "2019",
+      "precio": 29.99,
+      "imagenSmall": "juegos/StarWardsJediFallenOrder_L.jpg",
+      "imagenBig": "juegos/StarWardsJediFallenOrder_H.jpeg",
+      "created": "2022-11-12T12:00:00Z",
+      "updated": "2022-11-12T12:00:00Z"
+    }
+  },
+  {
+    "model": "productos.juegos",
+    "pk": 12,
+    "fields": {
+      "nombre": "Stardew Valley",
+      "descripcion": "Heredá una granja y armá tu vida en el campo: cultivá, criá animales, pescá y hacete amigo del pueblo.",
+      "categoria": "Simulación",
+      "desarrolladora": "ConcernedApe",
+      "fecha_de_lanzamiento": "2016",
+      "precio": 14.99,
+      "imagenSmall": "juegos/StardewValley_L.jpg",
+      "imagenBig": "juegos/StardewValley_H.jpg",
+      "created": "2022-11-13T12:00:00Z",
+      "updated": "2022-11-13T12:00:00Z"
+    }
+  },
+  {
+    "model": "productos.juegos",
+    "pk": 13,
+    "fields": {
+      "nombre": "The Stanley Parable",
+      "descripcion": "Una aventura narrativa donde un narrador comenta cada decisión que tomás, con muchos finales posibles.",
+      "categoria": "Aventura",
+      "desarrolladora": "Galactic Cafe",
+      "fecha_de_lanzamiento": "2013",
+      "precio": 14.99,
+      "imagenSmall": "juegos/TheStanleyParable_L.jpg",
+      "imagenBig": "juegos/TheStanleyParable_H.jpg",
+      "created": "2022-11-14T12:00:00Z",
+      "updated": "2022-11-14T12:00:00Z"
+    }
+  }
+]
